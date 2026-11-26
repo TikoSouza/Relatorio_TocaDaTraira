@@ -1,0 +1,1305 @@
+<!doctype html><html><head><meta charset=utf8><meta name="robots" content="noindex,nofollow"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Relatório Toca da Traíra 2026</title>
+<meta name="description" content="Relatório mensal de desempenho no Instagram e anúncios da Toca da Traíra.">
+<style>html,body{background:#f7f3ef;color:#120e0d}body{margin:0}:root{color-scheme:light}</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="data.js"></script>
+<script>
+(function(){
+  var C={},Dr={},On=[],cache={},aba='',DATA=window.RELATORIO||{};
+  function get(i){ if(DATA[i]) return DATA[i]; if(!cache[i]) cache[i]=C[i].fn.apply(null,C[i].inputs.map(get)); return cache[i]; }
+  function go(){ On.forEach(function(f){f()}); document.querySelectorAll('[data-draw]').forEach(function(el){var f=Dr[el.getAttribute('data-draw')]; if(f) f(el);}); }
+  window.dash={calc:function(n,o){C[n]=o},draw:function(n,f){Dr[n]=f},onData:function(f){On.push(f)},
+    params:function(){return {aba:aba}},
+    setParams:function(p){ if(p.aba!==aba){aba=p.aba; go();} },
+    setLink:function(n){ try{ history.replaceState(null,'','#'+n);}catch(e){ try{location.hash=n}catch(_){} } },
+    colors:[],
+    data:function(id){ try{ return {status:'ok',data:get(id)}; }catch(e){ return {status:'error',data:[]}; } }};
+  window.__go=go;
+})();
+</script>
+<div id="dash-root">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+/* Identidade: preto, laranja do logo e off-white. Cabeçalho escuro, corpo claro, cartões arredondados. */
+#dash-root{--dash-gutter:0;background:#f7f3ef}
+.rp{--color-fg:#17120f;--color-fg-muted:#6a5d5a;--color-bg:#f7f3ef;--color-panel:#ffffff;--color-border-line:#e8dfd8;--color-ok:#1c7c4a;--color-warn:#a85d00;--color-bad:#b3121f;--cds-text-secondary:#6a5d5a;
+  --rp-red:#d9792a;--rp-red-d:#a3531b;--rp-ink:#120e0d;--rp-paper:#f7f3ef;--rp-line:#e8dfd8;
+  display:block;min-width:0;color-scheme:light;background:var(--rp-paper);color:var(--color-fg);
+  font-family:'Inter',var(--font-anthropic-sans),system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+.rp *{box-sizing:border-box}
+.rp h1,.rp h2,.rp h3,.rp p{margin:0}
+.rp [hidden]{display:none!important}
+.rp-in{width:100%;max-width:1120px;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* cabeçalho */
+.rp-head{background:radial-gradient(900px 320px at 85% -20%,rgba(225,132,49,.40),transparent 60%),linear-gradient(180deg,#120e0d,#1b1210);color:#fff;border-bottom:3px solid var(--rp-red)}
+.rp-head .rp-in{display:flex;flex-wrap:wrap;gap:20px 32px;justify-content:space-between;align-items:flex-end;padding-block:28px 30px}
+.rp-logo{display:block;height:120px;width:auto;margin:0 0 14px -6px}
+.rp-kpis-sm .rp-kv{font-size:clamp(20px,2.2vw,26px);overflow-wrap:normal;white-space:nowrap}
+.rp-mark{display:inline-flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.28em;font-size:12px;text-transform:uppercase;color:#fff}
+.rp-mark i{display:inline-block;width:12px;height:12px;background:var(--rp-red);border-radius:2px}
+.rp-eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:rgba(255,255,255,.62);margin-top:18px}
+.rp-title{font-weight:800;font-size:clamp(38px,7vw,64px);line-height:1;letter-spacing:-.035em;margin-top:8px;text-wrap:balance}
+.rp-sub{margin-top:10px;color:rgba(255,255,255,.72);font-size:14px}
+.rp-period{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);border-radius:14px;padding:10px 16px;text-align:left;min-width:0}
+.rp-period small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:2px}
+.rp-period b{font-weight:600}
+
+/* abas de mês (fixas ao rolar) */
+.rp-tabsbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:rgba(247,243,239,.94);backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:saturate(1.2) blur(10px);border-bottom:1px solid var(--rp-line)}
+.rp-tabs{display:flex;flex-wrap:nowrap;gap:8px;padding-block:12px;overflow-x:auto;scrollbar-width:none}
+.rp-tabs::-webkit-scrollbar{display:none}
+.rp-tab{flex:0 0 auto;font:inherit;font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px;border:1px solid var(--rp-line);background:#fff;color:var(--color-fg-muted);cursor:pointer}
+.rp-tab:hover{color:var(--color-fg);border-color:#cdbfb6}
+.rp-tab:focus-visible{outline:2px solid var(--rp-red);outline-offset:2px}
+.rp-tab.is-on{background:var(--rp-ink);border-color:var(--rp-ink);color:#fff}
+#aba-ano.is-on{background:var(--rp-red);border-color:var(--rp-red)}
+
+/* estrutura */
+.rp-view{display:grid;gap:36px;padding-block:28px 56px;min-width:0}
+.rp-sec{display:grid;gap:14px;min-width:0}
+.rp-h2{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;letter-spacing:-.015em}
+.rp-h2::before{content:"";width:5px;height:20px;border-radius:3px;background:var(--rp-red);flex:none}
+.rp-hint{font-size:13px;color:var(--color-fg-muted);max-width:75ch}
+.rp-card{background:#fff;border:1px solid var(--rp-line);border-radius:18px;padding:20px 22px;min-width:0;box-shadow:0 1px 2px rgba(18,14,13,.04),0 10px 28px -16px rgba(18,14,13,.16)}
+.rp-lead{font-size:clamp(18px,2.4vw,22px);font-weight:500;line-height:1.5;text-wrap:pretty;max-width:68ch;letter-spacing:-.01em}
+.rp-card:has(>.rp-lead){border-left:5px solid var(--rp-red);display:grid;gap:10px}
+.rp-card .rp-h2::before{display:none}
+.rp-card .rp-h2{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--color-fg-muted);font-weight:700}
+
+/* indicadores */
+.rp-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.rp-kpis-sm{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.rp-kpi{background:#fff;border:1px solid var(--rp-line);border-radius:18px;padding:18px 20px;display:grid;gap:6px;align-content:start;min-width:0;box-shadow:0 1px 2px rgba(18,14,13,.04),0 10px 28px -16px rgba(18,14,13,.16)}
+.rp-kpi.is-main{background:var(--rp-ink);border-color:var(--rp-ink);color:#fff}
+.rp-kpi.is-accent{background:linear-gradient(135deg,var(--rp-red-d),var(--rp-red));border-color:transparent;color:#fff}
+.rp-kpi.is-main .rp-kl,.rp-kpi.is-main .rp-ks,.rp-kpi.is-main small,.rp-kpi.is-accent .rp-kl,.rp-kpi.is-accent .rp-ks,.rp-kpi.is-accent small{color:rgba(255,255,255,.78)}
+.rp-kl{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--color-fg-muted);font-weight:600}
+.rp-kv{font-weight:700;font-size:clamp(28px,3.4vw,36px);line-height:1.05;letter-spacing:-.03em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.rp-kd{font-size:13px;color:var(--color-fg-muted)}
+.rp-ks{font-size:12.5px;color:var(--color-fg-muted);line-height:1.4}
+.rp-delta{font-weight:700;font-variant-numeric:tabular-nums}
+.rp-delta.is-good{color:var(--color-ok)}
+.rp-delta.is-bad{color:var(--color-bad)}
+.rp-delta.is-flat,.rp-delta.is-na{color:var(--color-fg-muted)}
+.rp-kpi.is-main .rp-delta,.rp-kpi.is-accent .rp-delta{color:#fff}
+.rp-fol{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;align-items:start}
+.rp-fol .rp-kv{font-size:28px}
+
+/* alertas */
+.rp-alist{display:grid;gap:12px}
+.rp-al{border:1px solid var(--rp-line);border-left:5px solid #cdbfb6;border-radius:14px;padding:16px 18px;display:grid;gap:8px;background:#fff;min-width:0}
+.rp-al-queda{border-left-color:var(--color-bad)}
+.rp-al-atencao{border-left-color:var(--color-warn)}
+.rp-al-destaque{border-left-color:var(--color-ok)}
+.rp-al-top{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.rp-al-t{font-size:16px;font-weight:700;letter-spacing:-.01em}
+.rp-al-p,.rp-al-b{font-size:14.5px;line-height:1.6;text-wrap:pretty}
+.rp-al-b{color:var(--color-fg-muted)}
+.rp-al-b b{color:var(--color-fg);font-weight:600}
+.rp-pill{font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:800;padding:4px 9px;border-radius:999px;white-space:nowrap}
+.rp-pill-queda{background:color-mix(in srgb,var(--color-bad) 14%,#fff);color:var(--color-bad)}
+.rp-pill-atencao{background:color-mix(in srgb,var(--color-warn) 16%,#fff);color:var(--color-warn)}
+.rp-pill-destaque{background:color-mix(in srgb,var(--color-ok) 14%,#fff);color:var(--color-ok)}
+.rp-pill-contexto{background:#efe8e2;color:var(--color-fg-muted)}
+.rp-empty{color:var(--color-fg-muted);font-size:14.5px;background:#fff;border:1px dashed var(--rp-line);border-radius:14px;padding:16px 18px}
+
+/* tabelas */
+.rp-wrap{overflow-x:auto;border:1px solid var(--rp-line);border-radius:18px;background:#fff;box-shadow:0 1px 2px rgba(18,14,13,.04),0 10px 28px -16px rgba(18,14,13,.16)}
+.rp-table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed;min-width:640px;font-variant-numeric:tabular-nums}
+.rp-table th{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--color-fg-muted);text-align:left;padding:12px 14px;font-weight:700;background:#f4eee8}
+.rp-table td{padding:12px 14px;border-top:1px solid var(--rp-line);overflow-wrap:anywhere}
+.rp-table .rp-num,.rp-table th.rp-num{text-align:right}
+.rp-table.is-total td{font-weight:700;background:#faf6f2;border-top:2px solid var(--rp-line)}
+.rp-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rp-obs{display:block;font-size:12px;color:var(--color-fg-muted);font-weight:400;margin-top:2px}
+.rp-top{margin-left:8px;font-size:10px;font-weight:800;padding:2px 7px;border-radius:999px;background:var(--rp-red);color:#fff;letter-spacing:.06em}
+
+/* posts e influenciadores */
+.rp-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}
+.rp-grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px;align-items:start}
+.rp-post{display:grid;gap:12px;align-content:start;padding:0 0 20px;overflow:hidden}
+.rp .rp-post>*{margin-inline:20px}
+.rp .rp-post>.rp-media{margin:0}
+.rp .rp-post>:first-child:not(.rp-media){margin-top:20px}
+.rp-media{position:relative;aspect-ratio:4/3;background:var(--rp-ink);overflow:hidden}
+.rp-media a{display:block;height:100%}
+.rp-thumb{display:block;width:100%;height:100%;object-fit:cover}
+.rp-rank{position:absolute;left:14px;top:14px;background:var(--rp-red);color:#fff;font-weight:800;font-size:13px;padding:5px 11px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+.rp-post-h{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.rp-post-k{font-size:11.5px;font-weight:700;color:var(--rp-red-d);letter-spacing:.06em;text-transform:uppercase}
+.rp-post-t{font-weight:700;font-size:17px;line-height:1.3;letter-spacing:-.01em;margin-top:2px}
+.rp-post-t a,.rp-link{color:inherit;text-decoration:underline;text-decoration-color:#d4c6bd;text-underline-offset:3px}
+.rp-mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rp-m{background:#f6f1ec;border-radius:12px;padding:9px 4px;text-align:center;min-width:0}
+.rp-m b{display:block;font-size:15px;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.rp-m small{font-size:10.5px;color:var(--color-fg-muted)}
+.rp-rates{font-size:12.5px;color:var(--color-fg-muted);line-height:1.55}
+.rp-rates b{color:var(--color-fg)}
+.rp-tag{font-size:10px;letter-spacing:.09em;text-transform:uppercase;font-weight:800;padding:4px 9px;border-radius:999px;background:var(--rp-ink);color:#fff;white-space:nowrap}
+.rp-secret{border-radius:12px;padding:12px 14px;font-size:14px;line-height:1.55;background:color-mix(in srgb,var(--rp-red) 7%,#fff);border:1px solid color-mix(in srgb,var(--rp-red) 22%,#fff)}
+.rp-read{border:1px solid var(--rp-line);background:#fff;border-radius:16px;padding:16px 20px;display:grid;gap:8px;font-size:14.5px;line-height:1.6}
+.rp-read b{font-weight:700}
+.rp-inf{display:grid;gap:12px;align-content:start}
+.rp-inf-h{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.rp-inf-n{font-weight:800;font-size:17px;letter-spacing:-.01em;overflow-wrap:anywhere}
+.rp-thumb-tall{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:var(--rp-ink);border-radius:14px}
+.rp-pend{font-size:12.5px;color:var(--color-fg-muted);line-height:1.55}
+.rp-pend b{color:var(--color-fg)}
+.rp-press-stats{display:flex;flex-wrap:wrap;gap:28px}
+.rp-press-stats .rp-kv{font-size:32px}
+.rp-list{display:grid;gap:6px;font-size:13px}
+.rp-list a{color:var(--color-fg-muted);overflow-wrap:anywhere}
+.rp-li{display:grid;grid-template-columns:minmax(110px,170px) 1fr;gap:10px;align-items:baseline}
+.rp-bar{height:8px;border-radius:4px;background:#eee6df;overflow:hidden}
+.rp-bar i{display:block;height:100%;background:var(--rp-red);border-radius:4px}
+.rp-row{display:grid;gap:5px}
+.rp-row-h{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:600}
+
+/* gráficos */
+.rp-chart{position:relative;min-width:0}
+.rp-chart svg{display:block;max-width:100%}
+.rp-ax{font-size:10.5px;fill:#6a5d5a}
+.rp-vl{font-size:10px;fill:#6a5d5a;font-variant-numeric:tabular-nums}
+.rp-tip{position:absolute;pointer-events:none;display:none;z-index:5;background:var(--rp-ink);color:#fff;font-size:12.5px;padding:7px 10px;border-radius:10px;white-space:nowrap;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
+.rp-tip div:first-child{font-weight:700}
+.rp-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:12.5px;color:var(--color-fg-muted)}
+.rp-legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.rp-legend i.dot{border-radius:50%;background:#e0a100}
+.rp-ch-t{font-size:15px;font-weight:700;margin-bottom:10px;letter-spacing:-.01em}
+.rp-mth{display:grid;gap:12px}
+.rp-mth>h3{font-size:15px;font-weight:800;letter-spacing:.02em;text-transform:uppercase;color:var(--rp-red-d)}
+.rp-notes{border:1px solid var(--rp-line);background:#fff;border-radius:16px;padding:14px 18px;font-size:13px;color:var(--color-fg-muted);line-height:1.65}
+.rp-notes summary{cursor:pointer;font-weight:700;color:var(--color-fg)}
+.rp-notes p{margin-top:8px}
+.rp-foot{padding-block:28px 40px;text-align:center;font-size:12.5px;color:rgba(255,255,255,.62);background:var(--rp-ink)}
+
+@media (max-width:520px){.rp-logo{height:88px}.rp-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-kpi.is-main{grid-column:1/-1}.rp-kv{font-size:26px}.rp-mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.rp-li{grid-template-columns:1fr}.rp-head .rp-in{padding-block:22px 24px}}
+@media (prefers-reduced-motion:no-preference){.rp-tab{transition:background .2s ease-out,color .2s ease-out,border-color .2s ease-out}}
+[data-dash-source-state=refreshing]{opacity:.55}
+</style>
+
+<div class="rp">
+  <header class="rp-head">
+    <div class="rp-in">
+      <div>
+        <img class="rp-logo" src="img/logo-toca.png" alt="Toca da Traíra – O rei do pintado">
+        <p class="rp-eyebrow">Relatório de performance</p>
+        <h1 class="rp-title" id="titulo">Toca da Traíra</h1>
+        <p class="rp-sub">Elaborado por Grupo Mariana Alves</p>
+      </div>
+      <div class="rp-period"><small>Período</small><b data-draw="periodo" data-source="meses" data-field="periodo">—</b></div>
+    </div>
+  </header>
+
+  <div class="rp-tabsbar">
+    <nav class="rp-in rp-tabs" aria-label="Meses">
+      <button class="rp-tab" id="aba-1" data-aba="1" type="button">Janeiro</button>
+      <button class="rp-tab" id="aba-2" data-aba="2" type="button">Fevereiro</button>
+      <button class="rp-tab" id="aba-3" data-aba="3" type="button">Março</button>
+      <button class="rp-tab" id="aba-4" data-aba="4" type="button">Abril</button>
+      <button class="rp-tab" id="aba-5" data-aba="5" type="button">Maio</button>
+      <button class="rp-tab" id="aba-6" data-aba="6" type="button">Junho</button>
+      <button class="rp-tab" id="aba-7" data-aba="7" type="button">Julho</button>
+      <button class="rp-tab" id="aba-8" data-aba="8" type="button">Agosto</button>
+      <button class="rp-tab" id="aba-9" data-aba="9" type="button">Setembro</button>
+      <button class="rp-tab" id="aba-10" data-aba="10" type="button">Outubro</button>
+      <button class="rp-tab" id="aba-11" data-aba="11" type="button">Novembro</button>
+      <button class="rp-tab" id="aba-12" data-aba="12" type="button">Dezembro</button>
+    </nav>
+  </div>
+
+  <!-- ===================== VISTA DO MÊS ===================== -->
+  <main class="rp-view rp-in" id="vista-mes" hidden>
+    <section class="rp-card">
+      <h2 class="rp-h2" id="h-resumo">O que aconteceu no mês, em palavras simples</h2>
+      <p class="rp-lead" data-draw="resumo" data-source="mensal" data-field="resumo">—</p>
+    </section>
+
+    <section class="rp-sec" id="sec-kpi">
+      <h2 class="rp-h2" id="h-kpi">Visão geral da campanha</h2>
+      <div class="rp-kpis">
+        <div class="rp-kpi is-main" id="kpi-inv">
+          <p class="rp-kl">Total investido</p>
+          <p class="rp-kv"><span data-draw="kv_inv" data-source="meses" data-field="investido">—</span></p>
+          <p class="rp-kd"><span data-draw="kd_inv" data-source="mensal" data-field="var_investido">—</span> <small>vs. mês anterior</small></p>
+          <p class="rp-ks">investido em anúncios no mês</p>
+        </div>
+        <div class="rp-kpi is-accent" id="kpi-res">
+          <p class="rp-kl">Resultados dos anúncios</p>
+          <p class="rp-kv"><span data-draw="kv_res" data-source="meses" data-field="resultados">—</span></p>
+          <p class="rp-kd"><span data-draw="kd_res" data-source="mensal" data-field="var_resultados">—</span> <small>vs. mês anterior</small></p>
+          <p class="rp-ks">visitas ao perfil e cliques no link</p>
+        </div>
+        <div class="rp-kpi" id="kpi-cpr">
+          <p class="rp-kl">Custo por resultado</p>
+          <p class="rp-kv"><span data-draw="kv_cpr" data-source="mensal" data-field="cpr">—</span></p>
+          <p class="rp-kd"><span data-draw="kd_cpr" data-source="mensal" data-field="var_cpr">—</span> <small>vs. mês anterior</small></p>
+          <p class="rp-ks">média acumulada do ano: <span data-draw="ks_cpr_ano" data-source="mensal" data-field="cpr_ano">—</span></p>
+        </div>
+        <div class="rp-kpi" id="kpi-imp">
+          <p class="rp-kl">Impressões</p>
+          <p class="rp-kv"><span data-draw="kv_imp" data-source="meses" data-field="impressoes">—</span></p>
+          <p class="rp-kd"><span data-draw="kd_imp" data-source="mensal" data-field="var_impressoes">—</span> <small>vs. mês anterior</small></p>
+          <p class="rp-ks">vezes em que os anúncios apareceram</p>
+        </div>
+        <div class="rp-kpi" id="kpi-cpm">
+          <p class="rp-kl">Custo por mil impressões</p>
+          <p class="rp-kv"><span data-draw="kv_cpm" data-source="mensal" data-field="cpm">—</span></p>
+          <p class="rp-kd"><span data-draw="kd_cpm" data-source="mensal" data-field="var_cpm">—</span> <small>vs. mês anterior</small></p>
+          <p class="rp-ks">preço de leilão pago ao Meta</p>
+        </div>
+        <div class="rp-kpi" id="kpi-alc">
+          <p class="rp-kl">Alcance dos anúncios</p>
+          <p class="rp-kv"><span data-draw="kv_alc" data-source="meses" data-field="alcance">—</span></p>
+          <p class="rp-kd"><span data-draw="kd_alc" data-source="mensal" data-field="var_alcance">—</span> <small>vs. mês anterior</small></p>
+          <p class="rp-ks"><span data-draw="ks_alc" data-source="meses" data-field="metodo_alcance">—</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="rp-sec" id="sec-crescimento">
+      <h2 class="rp-h2" id="h-cresc">Crescimento do perfil</h2>
+      <p class="rp-hint">Resultados orgânicos e pagos do Instagram no período.</p>
+      <div class="rp-kpis rp-kpis-sm">
+        <div class="rp-kpi"><p class="rp-kl">Visualizações</p><p class="rp-kv"><span data-draw="gv_views" data-source="meses" data-field="views">—</span></p><p class="rp-kd"><span data-draw="gd_views" data-source="mensal" data-field="var_views">—</span> <small>vs. mês anterior</small></p></div>
+        <div class="rp-kpi"><p class="rp-kl">Interações</p><p class="rp-kv"><span data-draw="gv_inter" data-source="meses" data-field="interacoes">—</span></p><p class="rp-kd"><span data-draw="gd_inter" data-source="mensal" data-field="var_interacoes">—</span> <small>vs. mês anterior</small></p></div>
+        <div class="rp-kpi"><p class="rp-kl">Cliques no link</p><p class="rp-kv"><span data-draw="gv_cliq" data-source="meses" data-field="cliques_link">—</span></p><p class="rp-kd"><span data-draw="gd_cliq" data-source="mensal" data-field="var_cliques">—</span> <small>vs. mês anterior</small></p></div>
+        <div class="rp-kpi"><p class="rp-kl">Visitas ao perfil (total)</p><p class="rp-kv"><span data-draw="gv_vp" data-source="meses" data-field="visitas_perfil">—</span></p><p class="rp-kd"><span data-draw="gd_vp" data-source="mensal" data-field="var_visitas">—</span> <small>vs. mês anterior</small></p></div>
+        <div class="rp-kpi"><p class="rp-kl">Novos seguidores</p><p class="rp-kv"><span data-draw="gv_nov" data-source="meses" data-field="novos_seguidores">—</span></p><p class="rp-kd"><span data-draw="gd_nov" data-source="mensal" data-field="var_novos">—</span> <small>vs. mês anterior</small></p></div>
+      </div>
+      <div class="rp-card">
+        <div class="rp-fol">
+          <div><p class="rp-kl">Seguidores totais</p><p class="rp-kv"><span data-draw="fs_tot" data-source="meses" data-field="seguidores_total">—</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rp-sec" id="sec-campanhas">
+      <h2 class="rp-h2" id="h-camp">Desempenho por campanha</h2>
+      <p class="rp-hint">Campanhas agrupadas por praça ou finalidade, ordenadas por resultados. Resultados são visitas ao perfil e cliques no link; outros tipos (como conversas iniciadas) aparecem abaixo do nome e não somam no total. Vagas de emprego entram só com o investimento.</p>
+      <div class="rp-wrap">
+        <table class="rp-table" id="tab-camp" data-source="campanhas" data-row-key="mes_idx,campanha">
+          <colgroup><col style="width:28%"><col style="width:14%"><col style="width:16%"><col style="width:16%"><col style="width:14%"><col style="width:12%"></colgroup>
+          <thead><tr><th data-field="campanha">Campanha</th><th class="rp-num" data-field="resultados">Resultados</th><th class="rp-num" data-source="camp_calc" data-field="custo_visita">Custo/resultado</th><th class="rp-num" data-field="gasto">Investido</th><th class="rp-num" data-field="impressoes">Impressões</th><th class="rp-num" data-field="alcance">Alcance</th></tr></thead>
+          <tbody data-draw="camp_tbody"></tbody>
+        </table>
+        <table class="rp-table is-total" id="tab-tot" data-source="meses" data-row-key="mes_idx">
+          <colgroup><col style="width:28%"><col style="width:14%"><col style="width:16%"><col style="width:16%"><col style="width:14%"><col style="width:12%"></colgroup>
+          <thead class="rp-sr"><tr><th>Total</th><th data-field="resultados">Resultados</th><th data-source="mensal" data-field="cpr">Custo/resultado</th><th data-field="investido">Investido</th><th data-field="impressoes">Impressões</th><th data-field="alcance">Alcance</th></tr></thead>
+          <tbody data-draw="tot_tbody"></tbody>
+        </table>
+      </div>
+      <div data-draw="leitura_camp" data-source="leitura"></div>
+    </section>
+
+    <section class="rp-sec" id="sec-posts" hidden>
+      <h2 class="rp-h2" id="h-posts">Análise dos melhores posts</h2>
+      <p class="rp-hint">Os três posts do mês com mais interações. Posts feitos com influenciador têm uma etiqueta, porque seus números não representam o desempenho orgânico do perfil.</p>
+      <div class="rp-grid2" data-draw="posts_list" data-source="posts"></div>
+      <div data-draw="leitura_posts" data-source="leitura"></div>
+    </section>
+
+    <section class="rp-sec" id="sec-influ" hidden>
+      <h2 class="rp-h2" id="h-influ">Influenciadores no período</h2>
+      <div class="rp-grid3" data-draw="influ_list" data-source="influenciadores"></div>
+    </section>
+
+    <section class="rp-sec" id="sec-imprensa" hidden>
+      <h2 class="rp-h2" id="h-imprensa">Assessoria de imprensa</h2>
+      <div class="rp-card" data-draw="imp_box" data-source="imprensa"></div>
+    </section>
+
+    <section class="rp-sec" id="sec-publico" hidden>
+      <h2 class="rp-h2" id="h-publico">Público</h2>
+      <p class="rp-hint">Quem segue e acompanha o perfil, segundo o Instagram.</p>
+      <div class="rp-sec" data-draw="pub_box" data-source="publico"></div>
+    </section>
+
+    <section class="rp-sec">
+      <details class="rp-notes" id="notas-mes">
+        <summary>Como ler os números</summary>
+        <p><b>Resultados dos anúncios.</b> Somam as visitas ao perfil e os cliques no link gerados pelos anúncios. Conversas iniciadas e o alcance das campanhas de vagas não entram nessa soma. O custo por resultado considera só o investimento das campanhas que geram esses resultados; o total investido inclui todas.</p>
+        <p><b>Alcance dos anúncios.</b> É a soma do alcance de cada campanha original, então uma pessoa que viu duas campanhas conta duas vezes, inclusive dentro de uma mesma praça.</p>
+        <p><b>Seguidores totais.</b> O total do fim do mês é aproximado: o Instagram não informa o número exato de uma data passada.</p>
+        <p><b>Fonte.</b> Dados do Gerenciador de Anúncios Meta e do Instagram Insights, coletados direto do Meta.</p>
+      </details>
+    </section>
+  </main>
+
+  <!-- ===================== VISTA DO ANO ===================== -->
+  
+
+  <footer class="rp-foot"><div class="rp-in">Relatório elaborado por Grupo Mariana Alves · Dados do Gerenciador de Anúncios Meta e do Instagram Insights</div></footer>
+</div>
+
+<script>
+/* ---------- utilidades ---------- */
+const BR = ['#d9792a', '#17120f', '#f2c9a0'];
+const GRID = '#ece4de';
+const nf = new Intl.NumberFormat('pt-BR');
+const F = {
+  n: v => nf.format(Math.round(v)),
+  brl: v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' }),
+  brl0: v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 }),
+  d1: v => v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }),
+  pct: v => v.toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + '%',
+  k: v => v >= 1e6 ? (v / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mi'
+        : v >= 1e3 ? (v / 1e3).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mil'
+        : nf.format(Math.round(v)),
+  sgn: v => (v >= 0 ? '+' : '−') + nf.format(Math.round(Math.abs(v))),
+};
+F.brlk = v => 'R$ ' + F.k(v);
+F.brl2 = v => v.toFixed(2).replace('.', ',');
+const enc = s => String(s).replace(/[%&=]/g, c => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+function mark(node, src, field, where) {
+  node.setAttribute('data-source', src);
+  node.setAttribute('data-field', field);
+  if (where) node.setAttribute('data-where', where);
+}
+function h(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text !== undefined && text !== null) e.textContent = text;
+  return e;
+}
+function safeLink(a, url, label) {
+  a.textContent = label;
+  if (typeof url === 'string' && /^https:\/\//.test(url)) {
+    a.setAttribute('href', url);
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener noreferrer');
+  }
+  return a;
+}
+
+/* ---------- contexto: aba escolhida e dados prontos ---------- */
+function ctx() {
+  const g = id => { const d = dash.data(id); return d && d.status === 'ok' ? d.data : null; };
+  const meses = g('meses'), mensal = g('mensal');
+  if (!meses || !meses.length || !mensal) return null;
+  const idxs = meses.map(r => +r.mes_idx);
+  const latest = Math.max.apply(null, idxs);
+  const a = String((dash.params() || {}).aba || '');
+  const ano = a === 'ano';
+  let n = ano ? 0 : (+a || latest);
+  if (!ano && idxs.indexOf(n) < 0) n = latest;
+  return { g, meses, mensal, idxs, latest, ano, n,
+    m: meses.find(r => +r.mes_idx === n), mx: mensal.find(r => +r.mes_idx === n) };
+}
+
+/* ---------- indicadores calculados ---------- */
+dash.calc('mensal', {
+  title: 'Indicadores por mês',
+  description: 'Custo por visita, CPM e variação contra o mês anterior, calculados a partir de “Resumo por mês”.',
+  inputs: ['meses'],
+  fn: (meses) => {
+    const n = v => (v === null || v === undefined || v === '' ? null : Number(v));
+    const pc = (a, b) => (a === null || b === null || !b ? null : (a / b - 1) * 100);
+    const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const f0 = v => Math.round(v).toLocaleString('pt-BR');
+    const f1 = v => Math.abs(v).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+    const R = meses.map(r => ({ ...r })).sort((a, b) => a.mes_idx - b.mes_idx);
+    let acInv = 0, acRes = 0;
+    return R.map((r, i) => {
+      const p = i > 0 ? R[i - 1] : null;
+      const inv = n(r.investido), res = n(r.resultados), imp = n(r.impressoes);
+      const invR = n(r.gasto_resultados) !== null ? n(r.gasto_resultados) : inv;
+      acInv += invR; acRes += res;
+      const cpr = invR / res, cpm = inv / imp * 1000;
+      const cprAc = acInv / acRes;
+      const pcpr = p ? (n(p.gasto_resultados) !== null ? n(p.gasto_resultados) : n(p.investido)) / n(p.resultados) : null;
+      const pcpm = p ? n(p.investido) / n(p.impressoes) * 1000 : null;
+      const mesmoMetodo = !!p && p.metodo_alcance === r.metodo_alcance && r.metodo_alcance !== 'misto';
+      const liq = n(r.seguidores_saldo) !== null ? n(r.seguidores_saldo) : (p && r.seguidores_total_ok && p.seguidores_total_ok ? n(r.seguidores_total) - n(p.seguidores_total) : null);
+      const v = f => (p ? pc(n(r[f]), n(p[f])) : null);
+      const resumo = 'Em ' + r.mes + ' investimos ' + brl(inv) + ' em anúncios e tivemos ' + f0(res) + ' resultados (visitas ao perfil e cliques no link), a ' + brl(cpr) + ' cada. O perfil ganhou ' + f0(n(r.novos_seguidores)) + ' novos seguidores e chegou a ' + f0(n(r.seguidores_total)) + ' seguidores no total.';
+      return {
+        mes_idx: r.mes_idx, mes: r.mes,
+        cpr, cpm, cpr_ano: cprAc,
+        taxa_visita: res / imp * 100,
+        var_investido: v('investido'), var_resultados: v('resultados'), var_impressoes: v('impressoes'),
+        var_cpr: p ? pc(cpr, pcpr) : null, var_cpm: p ? pc(cpm, pcpm) : null,
+        var_alcance: mesmoMetodo ? pc(n(r.alcance), n(p.alcance)) : null,
+        var_views: v('views'), var_interacoes: v('interacoes'), var_cliques: v('cliques_link'),
+        var_visitas: v('visitas_perfil'), var_novos: v('novos_seguidores'),
+        seg_liquido: liq,
+        custo_seg_bruto: inv / n(r.novos_seguidores),
+        custo_seg_liquido: liq !== null && liq > 0 ? inv / liq : null,
+        resumo,
+      };
+    });
+  },
+});
+
+dash.calc('camp_calc', {
+  title: 'Indicadores por campanha',
+  description: 'Custo por visita, CPM e peso de cada campanha nas impressões do mês.',
+  inputs: ['campanhas'],
+  fn: (campanhas) => {
+    const n = v => (v === null || v === undefined || v === '' ? null : Number(v));
+    return campanhas.map(r => {
+      const mes = campanhas.filter(x => +x.mes_idx === +r.mes_idx);
+      const imp = mes.reduce((s, x) => s + n(x.impressoes), 0);
+      return {
+        mes_idx: r.mes_idx, campanha: r.campanha,
+        custo_visita: n(r.resultados) ? n(r.gasto) / n(r.resultados) : null,
+        cpm: n(r.impressoes) ? n(r.gasto) / n(r.impressoes) * 1000 : null,
+        part_impressoes: imp ? n(r.impressoes) / imp * 100 : null,
+      };
+    });
+  },
+});
+
+dash.calc('posts_calc', {
+  title: 'Taxas por post',
+  description: 'Engajamento, compartilhamentos e seguidores a cada mil pessoas alcançadas.',
+  inputs: ['posts'],
+  fn: (posts) => {
+    const n = v => (v === null || v === undefined || v === '' ? null : Number(v));
+    return posts.map(r => ({
+      mes_idx: r.mes_idx, titulo: r.titulo,
+      engajamento: n(r.alcance) ? n(r.interacoes) / n(r.alcance) * 100 : null,
+      compart_mil: n(r.alcance) ? n(r.compartilhamentos) / n(r.alcance) * 1000 : null,
+      seg_mil: n(r.alcance) && n(r.seguidores) !== null ? n(r.seguidores) / n(r.alcance) * 1000 : null,
+    }));
+  },
+});
+
+dash.calc('influ_calc', {
+  title: 'Retorno das parcerias',
+  description: 'Peso do post nas visualizações do mês, compartilhamentos e seguidores por mil visualizações e, quando há custo informado, CPM e custo por seguidor.',
+  inputs: ['influenciadores', 'meses'],
+  fn: (infl, meses) => {
+    const n = v => (v === null || v === undefined || v === '' ? null : Number(v));
+    return infl.map(r => {
+      const m = meses.find(x => +x.mes_idx === +r.mes_idx);
+      const v = n(r.views), c = n(r.custo), s = n(r.seguidores), sh = n(r.compartilhamentos);
+      return {
+        mes_idx: r.mes_idx, perfil: r.perfil,
+        part_views_mes: v !== null && m && n(m.views) && !r.acumulado_ate ? v / n(m.views) * 100 : null,
+        compart_mil: v && sh !== null ? sh / v * 1000 : null,
+        seg_mil: v && s !== null ? s / v * 1000 : null,
+        cpm: c !== null && v ? c / v * 1000 : null,
+        custo_seguidor: c !== null && s ? c / s : null,
+      };
+    });
+  },
+});
+
+dash.calc('alertas', {
+  title: 'Pontos de atenção e destaques',
+  description: 'Compara cada mês com o anterior. Marca queda de visualizações acima de 20%, queda de visitas acima de 25%, alta do custo por visita acima de 15% e altas expressivas, e junta as causas que os dados mostram.',
+  inputs: ['meses', 'campanhas', 'influenciadores'],
+  fn: (meses, campanhas, influ) => {
+    const LIM = { quedaViews: 20, quedaVisitas: 25, altaCusto: 15, entregaMin: 70, altaDestaque: 25 };
+    const n = v => (v === null || v === undefined || v === '' ? null : Number(v));
+    const f1 = v => Math.abs(v).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+    const f0 = v => Math.round(v).toLocaleString('pt-BR');
+    const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const sg = v => (v >= 0 ? '+' : '−') + f1(v) + '%';
+    const pc = (a, b) => (a === null || b === null || !b ? null : (a / b - 1) * 100);
+    const M = meses.map(r => ({ ...r })).sort((a, b) => a.mes_idx - b.mes_idx);
+    const nInf = idx => influ.filter(r => +r.mes_idx === idx).length;
+    const maxInf = Math.max(0, ...M.map(r => nInf(+r.mes_idx)));
+    const atipica = idx => {
+      const C = campanhas.filter(r => +r.mes_idx === idx);
+      const impT = C.reduce((s, r) => s + n(r.impressoes), 0);
+      const gT = C.reduce((s, r) => s + n(r.gasto), 0);
+      for (const c of C) {
+        const share = n(c.impressoes) / impT;
+        const cpmC = n(c.gasto) / n(c.impressoes) * 1000;
+        const impR = impT - n(c.impressoes), gR = gT - n(c.gasto);
+        const cpmR = impR > 0 ? gR / impR * 1000 : null;
+        if (share >= 0.5 && cpmR !== null && cpmC < cpmR * 0.5) return { nome: c.campanha, share: share * 100, cpmC, cpmR };
+      }
+      return null;
+    };
+    const ORD = { queda: 1, atencao: 2, contexto: 3, destaque: 4 };
+    const out = [];
+    const add = (idx, id, tipo, titulo, texto, rc, causa, rp, prox) =>
+      out.push({ mes_idx: idx, id, tipo, ordem: ORD[tipo], titulo, texto, rotulo_causa: rc, causa, rotulo_proximo: rp, proximo: prox });
+    M.forEach((r, i) => {
+      const idx = +r.mes_idx;
+      const p = i > 0 ? M[i - 1] : null;
+      const inv = n(r.investido), res = n(r.resultados);
+      const at = atipica(idx);
+      if (at) {
+        add(idx, 'campanha_atipica', 'contexto', 'Uma campanha ficou fora da curva',
+          at.nome + ' concentrou ' + f0(at.share) + '% das impressões do mês, a ' + brl(at.cpmC) + ' por mil, contra ' + brl(at.cpmR) + ' nas demais campanhas.',
+          'Como ler', 'Esse pico eleva os totais do mês e deve ser levado em conta ao comparar com os meses seguintes.', '', '');
+      }
+      if (!p) return;
+      const dInv = pc(inv, n(p.investido));
+      const cpr = inv / res, pcpr = n(p.investido) / n(p.resultados);
+      const dCpr = pc(cpr, pcpr);
+      const cpm = inv / n(r.impressoes) * 1000, pcpm = n(p.investido) / n(p.impressoes) * 1000;
+      const dCpm = pc(cpm, pcpm);
+      const dRes = pc(res, n(p.resultados));
+      const dViews = pc(n(r.views), n(p.views));
+      const dNov = pc(n(r.novos_seguidores), n(p.novos_seguidores));
+      const pAt = atipica(+p.mes_idx);
+      const ni = nInf(idx), npi = nInf(+p.mes_idx);
+      const infTxt = ni === 0
+        ? 'Nenhuma publicação de influenciador registrada no mês' + (npi > 0 ? ' (no mês anterior foram ' + npi + ').' : '.')
+        : (ni < npi ? 'Menos publicações de influenciadores registradas do que no mês anterior (' + npi + ' → ' + ni + ').' : '');
+      const pAtTxt = pAt ? p.mes + ' teve uma campanha fora da curva (' + pAt.nome + ': ' + f0(pAt.share) + '% das impressões a ' + brl(pAt.cpmC) + ' por mil, contra ' + brl(pAt.cpmR) + ' nas demais), o que elevou a base de comparação.' : '';
+
+      if (dViews !== null && dViews <= -LIM.quedaViews) {
+        const causas = [];
+        const oV = pc(n(r.views_organicas), n(p.views_organicas)), pV = pc(n(r.views_pagas), n(p.views_pagas));
+        if (oV !== null && pV !== null) causas.push('Das visualizações, a parte orgânica variou ' + sg(oV) + ' (' + f0(n(p.views_organicas)) + ' → ' + f0(n(r.views_organicas)) + ') e a paga ' + sg(pV) + ' (' + f0(n(p.views_pagas)) + ' → ' + f0(n(r.views_pagas)) + ').');
+        if (dInv !== null && dInv <= -10) causas.push('O investimento em anúncios foi ' + f1(dInv) + '% menor que no mês anterior (' + brl(n(p.investido)) + ' → ' + brl(inv) + ').');
+        if (pAtTxt) causas.push(pAtTxt);
+        if (infTxt) causas.push(infTxt);
+        const prox = [];
+        if (ni < npi || ni === 0) prox.push('Programar publicações de influenciadores para sustentar as visualizações orgânicas.');
+        if (dInv !== null && dInv <= -10) prox.push('Revisar o investimento planejado das campanhas.');
+        if (!prox.length) prox.push('Acompanhar a recuperação no mês seguinte.');
+        add(idx, 'views_queda', 'queda', 'Visualizações do perfil: ' + sg(dViews),
+          'As visualizações passaram de ' + f0(n(p.views)) + ' para ' + f0(n(r.views)) + ' (' + sg(dViews) + ' contra ' + p.mes + ').',
+          'O que os dados mostram', causas.length ? causas.join(' ') : 'Os dados registrados não explicam esta queda por si só.',
+          'Próximo passo', prox.join(' '));
+      }
+      let cobriuCusto = false;
+      if (dRes !== null && dRes <= -LIM.quedaVisitas) {
+        const causas = [];
+        let prox;
+        if (dCpr !== null && dCpr >= LIM.altaCusto) {
+          causas.push('O investimento variou ' + sg(dInv) + ' e o custo por visita subiu ' + f1(dCpr) + '% (' + brl(pcpr) + ' → ' + brl(cpr) + '), por isso as visitas caíram mais do que a verba.');
+          prox = 'Testar novos criativos e públicos para reduzir o custo por visita.';
+          cobriuCusto = true;
+        } else if (dInv !== null && dInv <= -10 && dCpr !== null && Math.abs(dCpr) < 10) {
+          causas.push('O investimento caiu ' + f1(dInv) + '% e o custo por visita ficou estável (' + sg(dCpr) + '): a queda é de volume, não de eficiência.');
+          prox = 'Retomar o nível de investimento planejado.';
+        } else {
+          prox = 'Acompanhar a recuperação no mês seguinte.';
+        }
+        if (pAtTxt) causas.push(pAtTxt);
+        add(idx, 'resultados_queda', 'queda', 'Visitas ao perfil pelos anúncios: ' + sg(dRes),
+          f0(n(p.resultados)) + ' → ' + f0(res) + ' visitas, com investimento de ' + brl(inv) + ' (' + sg(dInv) + ') e custo por visita de ' + brl(cpr) + ' (' + sg(dCpr) + ').',
+          'O que os dados mostram', causas.length ? causas.join(' ') : 'Os dados registrados não explicam esta queda por si só.',
+          'Próximo passo', prox);
+      }
+      if (!cobriuCusto && dCpr !== null && dCpr >= LIM.altaCusto) {
+        add(idx, 'cpr_alta', 'atencao', 'Custo por visita: ' + sg(dCpr),
+          'O custo por visita passou de ' + brl(pcpr) + ' para ' + brl(cpr) + ' (' + sg(dCpr) + ').',
+          'O que os dados mostram', (pAtTxt || (dCpm !== null && dCpm >= 10 ? 'O custo por mil impressões subiu ' + f1(dCpm) + '% (' + brl(pcpm) + ' → ' + brl(cpm) + ').' : 'Os dados registrados não explicam esta alta por si só.')),
+          'Próximo passo', 'Testar novos criativos e públicos para reduzir o custo por visita.');
+      }
+      const dest = [];
+      if (dViews !== null && dViews >= LIM.altaDestaque) dest.push('visualizações ' + sg(dViews));
+      if (dRes !== null && dRes >= LIM.altaDestaque) dest.push('visitas pelos anúncios ' + sg(dRes));
+      if (dCpr !== null && dCpr <= -10) dest.push('custo por visita ' + sg(dCpr));
+      if (dNov !== null && dNov >= LIM.altaDestaque) dest.push('novos seguidores ' + sg(dNov));
+      if (dest.length) {
+        const ctxs = [];
+        if (dInv !== null && Math.abs(dInv) >= 10) ctxs.push('Investimento ' + sg(dInv) + ' (' + brl(n(p.investido)) + ' → ' + brl(inv) + ').');
+        if (ni > 0) ctxs.push(ni + (ni === 1 ? ' publicação de influenciador registrada' : ' publicações de influenciadores registradas') + (ni === maxInf && maxInf > 1 ? ', o maior número do ano.' : '.'));
+        add(idx, 'destaque', 'destaque', 'Destaque do mês',
+          'Contra ' + p.mes + ': ' + dest.join(', ') + '.',
+          'Contexto', ctxs.join(' '), '', '');
+      }
+    });
+    return out;
+  },
+});
+
+dash.calc('leitura', {
+  title: 'Leitura de campanhas e posts',
+  description: 'Aponta a campanha com menor e maior custo por visita no mês e os posts próprios com melhor taxa de compartilhamento e de seguidores por alcance.',
+  inputs: ['campanhas', 'posts'],
+  fn: (campanhas, posts) => {
+    const n = v => (v === null || v === undefined || v === '' ? null : Number(v));
+    const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const f1 = v => v.toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+    const out = [];
+    [...new Set(campanhas.map(r => +r.mes_idx))].forEach(m => {
+      const C = campanhas.filter(r => +r.mes_idx === m);
+      const tot = C.reduce((s, r) => s + n(r.gasto), 0);
+      const rel = C.filter(r => n(r.resultados) > 0 && n(r.gasto) / tot >= 0.1)
+        .map(r => ({ nome: r.campanha, cpr: n(r.gasto) / n(r.resultados) })).sort((a, b) => a.cpr - b.cpr);
+      if (rel.length >= 2) {
+        const b = rel[0], w = rel[rel.length - 1];
+        if (w.cpr >= b.cpr * 1.25) {
+          out.push({ mes_idx: m, bloco: 'campanhas',
+            texto: 'Menor custo por resultado: ' + b.nome + ' (' + brl(b.cpr) + '). Maior: ' + w.nome + ' (' + brl(w.cpr) + '). As campanhas têm objetivos diferentes, então a comparação é uma referência, não uma regra.',
+            recomendacao: 'Manter ' + b.nome + ' como referência de custo e testar novos criativos em ' + w.nome + '.' });
+        }
+      }
+    });
+    [...new Set(posts.map(r => +r.mes_idx))].forEach(m => {
+      const P = posts.filter(r => +r.mes_idx === m && !r.influenciador && n(r.alcance) > 0);
+      if (P.length < 2) return;
+      const by = f => [...P].sort((a, b) => f(b) - f(a))[0];
+      const sh = by(r => n(r.compartilhamentos) / n(r.alcance));
+      const al = by(r => n(r.alcance));
+      const rs = r => f1(n(r.compartilhamentos) / n(r.alcance) * 1000);
+      const texto = 'Entre os posts próprios, "' + sh.titulo + '" teve mais compartilhamentos para o seu alcance (' + rs(sh) + ' por mil pessoas alcançadas). O maior alcance foi de "' + al.titulo + '" (' + n(al.alcance).toLocaleString('pt-BR') + ' pessoas).';
+      const rec = null;
+      out.push({ mes_idx: m, bloco: 'posts', texto, recomendacao: rec });
+    });
+    return out;
+  },
+});
+
+dash.calc('ano', {
+  title: 'Resumo do ano',
+  description: 'Totais e médias de todos os meses do relatório.',
+  inputs: ['meses', 'influenciadores'],
+  fn: (meses, influ) => {
+    const n = v => (v === null || v === undefined || v === '' ? null : Number(v));
+    const brl = v => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    const f0 = v => Math.round(v).toLocaleString('pt-BR');
+    const M = meses.map(r => ({ ...r })).sort((a, b) => a.mes_idx - b.mes_idx);
+    const sum = f => M.reduce((s, r) => s + n(r[f]), 0);
+    const inv = sum('investido'), res = sum('resultados'), imp = sum('impressoes'), nov = sum('novos_seguidores');
+    const first = M[0], last = M[M.length - 1];
+    const seg = n(last.seguidores_total), seg0 = n(first.seguidores_total);
+    const resumo = 'De ' + String(first.mes).toLowerCase() + ' a ' + String(last.mes).toLowerCase() + ' de ' + last.ano + ' investimos ' + brl(inv) + ' em anúncios e tivemos ' + f0(res) + ' visitas ao perfil, a ' + brl(inv / res) + ' cada. O perfil ganhou ' + f0(nov) + ' novos seguidores e tem ' + f0(seg) + ' no total.';
+    return [{
+      n_meses: M.length, primeiro_mes: first.mes, ultimo_mes: last.mes,
+      investido_total: inv, resultados_total: res, impressoes_total: imp,
+      cpr_medio: inv / res, cpm_medio: inv / imp * 1000,
+      novos_total: nov, seguidores_atual: seg, seguidores_inicial: seg0,
+      n_parcerias: influ.length, resumo,
+    }];
+  },
+});
+
+/* ---------- abas ---------- */
+const tabs = Array.prototype.slice.call(document.querySelectorAll('.rp-tab'));
+let hashDone = false;
+tabs.forEach(b => b.addEventListener('click', () => {
+  const v = b.getAttribute('data-aba');
+  dash.setParams({ aba: v });
+  dash.setLink('aba-' + v);
+}));
+dash.onData(() => {
+  const c = ctx();
+  if (c && !hashDone) {
+    hashDone = true;
+    const m = /^#aba-(\d+)$/.exec(location.hash || '');
+    if (m && !((dash.params() || {}).aba)) dash.setParams({ aba: m[1] });
+  }
+  const aba = c ? (c.ano ? 'ano' : String(c.n)) : '';
+  tabs.forEach(b => {
+    const v = b.getAttribute('data-aba');
+    b.hidden = !c || !(v === 'ano' || c.idxs.indexOf(+v) >= 0);
+    const on = v === aba;
+    b.classList.toggle('is-on', on);
+    b.setAttribute('aria-selected', on ? 'true' : 'false');
+  });
+  const vAno = document.getElementById('vista-ano');
+  const vMes = document.getElementById('vista-mes');
+  if (vAno) vAno.hidden = aba !== 'ano';
+  if (vMes) vMes.hidden = !c || aba === 'ano';
+  if (c && !c.ano) {
+    [['sec-posts', 'posts'], ['sec-influ', 'influenciadores'], ['sec-imprensa', 'imprensa'], ['sec-publico', 'publico']].forEach(pair => {
+      const el = document.getElementById(pair[0]);
+      const rows = c.g(pair[1]);
+      if (el) el.hidden = !(rows && rows.some(r => +r.mes_idx === c.n));
+    });
+  }
+});
+
+/* ---------- desenhos genéricos ---------- */
+function numDraw(name, src, field, fmt) {
+  dash.draw(name, el => {
+    const c = ctx();
+    if (!c || c.ano) { el.textContent = '—'; return; }
+    const row = src === 'meses' ? c.m : c.mx;
+    mark(el, src, field, 'mes_idx=' + c.n);
+    const v = row ? row[field] : null;
+    el.textContent = v === null || v === undefined || !isFinite(v) ? '—' : fmt(v);
+  });
+}
+function deltaDraw(name, field, tone) {
+  dash.draw(name, el => {
+    const c = ctx();
+    el.className = 'rp-delta is-na';
+    if (!c || c.ano || !c.mx) { el.textContent = '—'; return; }
+    mark(el, 'mensal', field, 'mes_idx=' + c.n);
+    const v = c.mx[field];
+    if (v === null || v === undefined || !isFinite(v)) { el.textContent = '—'; return; }
+    const up = v >= 0;
+    el.textContent = (up ? '▲ ' : '▼ ') + F.d1(Math.abs(v)) + '%';
+    let good = tone === 'neutral' ? null : (tone === 'up' ? up : !up);
+    if (Math.abs(v) < 0.05) good = null;
+    el.className = 'rp-delta ' + (good === null ? 'is-flat' : good ? 'is-good' : 'is-bad');
+  });
+}
+[
+  ['inv', 'meses', 'investido', F.brl, 'var_investido', 'neutral'],
+  ['res', 'meses', 'resultados', F.n, 'var_resultados', 'up'],
+  ['cpr', 'mensal', 'cpr', F.brl, 'var_cpr', 'down'],
+  ['imp', 'meses', 'impressoes', F.n, 'var_impressoes', 'up'],
+  ['cpm', 'mensal', 'cpm', F.brl, 'var_cpm', 'down'],
+  ['alc', 'meses', 'alcance', F.n, 'var_alcance', 'up'],
+].forEach(k => { numDraw('kv_' + k[0], k[1], k[2], k[3]); deltaDraw('kd_' + k[0], k[4], k[5]); });
+[
+  ['views', 'views', 'var_views'], ['inter', 'interacoes', 'var_interacoes'], ['cliq', 'cliques_link', 'var_cliques'],
+  ['vp', 'visitas_perfil', 'var_visitas'], ['nov', 'novos_seguidores', 'var_novos'],
+].forEach(k => { numDraw('gv_' + k[0], 'meses', k[1], F.n); deltaDraw('gd_' + k[0], k[2], 'up'); });
+numDraw('ks_cpr_ano', 'mensal', 'cpr_ano', F.brl);
+numDraw('fs_tot', 'meses', 'seguidores_total', F.n);
+
+const METODO = {
+  unico: 'pessoas únicas',
+  soma: 'soma do alcance de cada campanha',
+  misto: 'soma das campanhas, em parte sem repetições',
+};
+dash.draw('ks_alc', el => {
+  const c = ctx();
+  if (!c || c.ano || !c.m) { el.textContent = '—'; return; }
+  mark(el, 'meses', 'metodo_alcance', 'mes_idx=' + c.n);
+  el.textContent = METODO[c.m.metodo_alcance] || '—';
+});
+
+dash.draw('periodo', el => {
+  const c = ctx();
+  if (!c) { el.textContent = '—'; return; }
+  if (c.ano) {
+    const s = c.meses.slice().sort((a, b) => a.mes_idx - b.mes_idx);
+    el.removeAttribute('data-where');
+    el.textContent = s[0].mes + ' a ' + s[s.length - 1].mes + ' de ' + s[0].ano;
+    return;
+  }
+  mark(el, 'meses', 'periodo', 'mes_idx=' + c.n);
+  el.textContent = c.m ? c.m.periodo : '—';
+});
+
+dash.draw('resumo', el => {
+  const c = ctx();
+  if (!c || c.ano || !c.mx) { el.textContent = '—'; return; }
+  mark(el, 'mensal', 'resumo', 'mes_idx=' + c.n);
+  el.textContent = c.mx.resumo || '—';
+});
+
+/* ---------- alertas ---------- */
+const ROT = { queda: 'Queda', atencao: 'Atenção', contexto: 'Contexto', destaque: 'Destaque' };
+function alertItem(r, compact) {
+  const w = 'mes_idx=' + r.mes_idx + '&id=' + enc(r.id);
+  const box = h('article', 'rp-al rp-al-' + r.tipo);
+  const top = h('div', 'rp-al-top');
+  top.appendChild(h('span', 'rp-pill rp-pill-' + r.tipo, ROT[r.tipo] || r.tipo));
+  const t = h('h3', 'rp-al-t', r.titulo); mark(t, 'alertas', 'titulo', w);
+  top.appendChild(t);
+  box.appendChild(top);
+  const p = h('p', 'rp-al-p', r.texto); mark(p, 'alertas', 'texto', w);
+  box.appendChild(p);
+  if (r.causa) {
+    const d = h('p', 'rp-al-b');
+    d.appendChild(h('b', null, r.rotulo_causa + ': '));
+    const s = h('span', null, r.causa); mark(s, 'alertas', 'causa', w);
+    d.appendChild(s);
+    box.appendChild(d);
+  }
+  return box;
+}
+dash.draw('alertas', el => {
+  el.replaceChildren();
+  const c = ctx();
+  if (!c || c.ano) return;
+  const al = c.g('alertas');
+  if (!al) { el.textContent = '—'; return; }
+  const rows = al.filter(r => +r.mes_idx === c.n).sort((a, b) => a.ordem - b.ordem);
+  if (!rows.length) {
+    const first = Math.min.apply(null, c.idxs) === c.n;
+    el.appendChild(h('p', 'rp-empty', first ? 'Primeiro mês do ano: ainda não há mês anterior para comparar.' : 'Nenhuma variação fora do padrão neste mês.'));
+    return;
+  }
+  rows.forEach(r => el.appendChild(alertItem(r, false)));
+});
+
+/* ---------- campanhas ---------- */
+dash.draw('camp_tbody', tb => {
+  tb.replaceChildren();
+  const c = ctx();
+  if (!c || c.ano) return;
+  const rows = (c.g('campanhas') || []).filter(r => +r.mes_idx === c.n).sort((a, b) => (b.resultados || 0) - (a.resultados || 0) || b.gasto - a.gasto);
+  const cc = c.g('camp_calc') || [];
+  rows.forEach((r, i) => {
+    const calc = cc.find(x => +x.mes_idx === +r.mes_idx && x.campanha === r.campanha);
+    const tr = document.createElement('tr');
+    tr.setAttribute('data-key', enc(r.mes_idx) + ',' + enc(r.campanha));
+    const td0 = h('td');
+    td0.appendChild(h('b', null, r.campanha));
+    if (i === 0) td0.appendChild(h('span', 'rp-top', 'TOP'));
+    if (r.obs) td0.appendChild(h('small', 'rp-obs', r.obs));
+    tr.appendChild(td0);
+    const vals = [
+      [r.resultados, F.n], [calc ? calc.custo_visita : null, F.brl], [r.gasto, F.brl],
+      [r.impressoes, F.n], [r.alcance, F.n],
+    ];
+    vals.forEach(pair => tr.appendChild(h('td', 'rp-num', pair[0] === null || pair[0] === undefined ? '—' : pair[1](pair[0]))));
+    tb.appendChild(tr);
+  });
+});
+dash.draw('tot_tbody', tb => {
+  tb.replaceChildren();
+  const c = ctx();
+  if (!c || c.ano || !c.m) return;
+  const tr = document.createElement('tr');
+  tr.setAttribute('data-key', enc(c.n));
+  tr.appendChild(h('td', null, 'Total do mês'));
+  [[c.m.resultados, F.n], [c.mx ? c.mx.cpr : null, F.brl], [c.m.investido, F.brl], [c.m.impressoes, F.n], [c.m.alcance, F.n]].forEach(pair =>
+    tr.appendChild(h('td', 'rp-num', pair[0] === null || pair[0] === undefined ? '—' : pair[1](pair[0]))));
+  tb.appendChild(tr);
+});
+function leituraDraw(name, bloco) {
+  dash.draw(name, el => {
+    el.replaceChildren();
+    const c = ctx();
+    if (!c || c.ano) return;
+    const r = (c.g('leitura') || []).find(x => +x.mes_idx === c.n && x.bloco === bloco);
+    if (!r) return;
+    const w = 'mes_idx=' + r.mes_idx + '&bloco=' + bloco;
+    const box = h('div', 'rp-read');
+    const p1 = h('p'); p1.appendChild(h('b', null, 'Leitura do mês: '));
+    const s1 = h('span', null, r.texto); mark(s1, 'leitura', 'texto', w); p1.appendChild(s1);
+    box.appendChild(p1);
+    el.appendChild(box);
+  });
+}
+leituraDraw('leitura_camp', 'campanhas');
+leituraDraw('leitura_posts', 'posts');
+
+/* ---------- posts ---------- */
+dash.draw('posts_list', el => {
+  el.replaceChildren();
+  const c = ctx();
+  if (!c || c.ano) return;
+  const rows = (c.g('posts') || []).filter(r => +r.mes_idx === c.n).slice(0, 3);
+  const pcalc = c.g('posts_calc') || [];
+  const M = [['Views', 'views', F.n], ['Alcance', 'alcance', F.n], ['Interações', 'interacoes', F.n], ['Curtidas', 'curtidas', F.n],
+    ['Coment.', 'comentarios', F.n], ['Compart.', 'compartilhamentos', F.n], ['Salvos', 'salvos', F.n]];
+  rows.forEach((p, i) => {
+    const w = 'mes_idx=' + p.mes_idx + '&titulo=' + enc(p.titulo);
+    const card = h('article', 'rp-card rp-post');
+    if (p.imagem) {
+      const md = h('div', 'rp-media');
+      const im = h('img', 'rp-thumb'); im.setAttribute('src', p.imagem); im.setAttribute('alt', 'Capa do post ' + p.titulo); im.setAttribute('loading', 'lazy');
+      const lk = h('a'); if (/^https:\/\//.test(p.url || '')) { lk.setAttribute('href', p.url); lk.setAttribute('target', '_blank'); lk.setAttribute('rel', 'noopener noreferrer'); }
+      lk.appendChild(im); md.appendChild(lk); md.appendChild(h('span', 'rp-rank', '#' + (i + 1)));
+      card.appendChild(md);
+    }
+    const hd = h('div', 'rp-post-h');
+    const left = h('div');
+    left.appendChild(h('p', 'rp-post-k', p.formato + ' · ' + p.data));
+    const t = h('p', 'rp-post-t'); t.appendChild(safeLink(h('a'), p.url, p.titulo)); left.appendChild(t);
+    left.appendChild(h('p', 'rp-hint', 'Tema: ' + p.tema));
+    hd.appendChild(left);
+    if (p.influenciador) hd.appendChild(h('span', 'rp-tag', 'Influenciador'));
+    card.appendChild(hd);
+    const g = h('div', 'rp-mgrid');
+    M.forEach(m => {
+      const cell = h('div', 'rp-m');
+      const b = h('b', null, p[m[1]] === null || p[m[1]] === undefined ? '—' : m[2](p[m[1]])); mark(b, 'posts', m[1], w);
+      cell.appendChild(b); cell.appendChild(h('small', null, m[0]));
+      g.appendChild(cell);
+    });
+    card.appendChild(g);
+    const pc = pcalc.find(x => +x.mes_idx === +p.mes_idx && x.titulo === p.titulo);
+    if (pc) {
+      const r = h('p', 'rp-rates');
+      r.appendChild(document.createTextNode('Engajamento '));
+      const a = h('span', null, pc.engajamento === null ? '—' : F.d1(pc.engajamento) + '%'); mark(a, 'posts_calc', 'engajamento', w); r.appendChild(a);
+      r.appendChild(document.createTextNode(' · compartilhamentos por mil alcançados '));
+      const b = h('span', null, pc.compart_mil === null ? '—' : F.d1(pc.compart_mil)); mark(b, 'posts_calc', 'compart_mil', w); r.appendChild(b);
+      card.appendChild(r);
+    }
+    const an = h('p', 'rp-al-b', p.analise); mark(an, 'posts', 'analise', w); card.appendChild(an);
+    const sec = h('div', 'rp-secret');
+    sec.appendChild(h('b', null, '🔑 O segredo: '));
+    const ss = h('span', null, p.segredo); mark(ss, 'posts', 'segredo', w); sec.appendChild(ss);
+    card.appendChild(sec);
+    el.appendChild(card);
+  });
+});
+
+/* ---------- influenciadores ---------- */
+dash.draw('influ_list', el => {
+  el.replaceChildren();
+  const c = ctx();
+  if (!c || c.ano) return;
+  const rows = (c.g('influenciadores') || []).filter(r => +r.mes_idx === c.n);
+  const calc = c.g('influ_calc') || [];
+  const M = [['Views', 'views'], ['Alcance', 'alcance'], ['Interações', 'interacoes'], ['Curtidas', 'curtidas'],
+    ['Coment.', 'comentarios'], ['Compart.', 'compartilhamentos'], ['Tempo médio', 'tempo_medio_s'], ['Seguidores do perfil', 'seguidores_perfil']];
+  const tem = v => v !== null && v !== undefined;
+  rows.forEach(r => {
+    const w = 'mes_idx=' + r.mes_idx + '&perfil=' + enc(r.perfil);
+    const k = calc.find(x => +x.mes_idx === +r.mes_idx && x.perfil === r.perfil) || {};
+    const card = h('article', 'rp-card rp-inf');
+    const hd = h('div', 'rp-inf-h');
+    hd.appendChild(h('span', 'rp-inf-n', r.perfil));
+    hd.appendChild(h('span', 'rp-pill rp-pill-destaque', '✓ Realizado'));
+    card.appendChild(hd);
+    const lk = h('p', 'rp-hint'); lk.appendChild(safeLink(h('a', 'rp-link'), r.url, 'Ver publicação no Instagram →')); card.appendChild(lk);
+    if (r.imagem) {
+      const im = h('img', 'rp-thumb rp-thumb-tall'); im.setAttribute('src', r.imagem); im.setAttribute('alt', 'Capa do reel de ' + r.perfil);
+      card.appendChild(im);
+    }
+    if (M.some(m => tem(r[m[1]]))) {
+      const g = h('div', 'rp-mgrid');
+      M.forEach(m => {
+        const v = r[m[1]];
+        if (!tem(v)) return;
+        const cell = h('div', 'rp-m');
+        const b = h('b', null, v === null || v === undefined ? '—' : (m[1] === 'tempo_medio_s' ? v + 's' : F.n(v))); mark(b, 'influenciadores', m[1], w);
+        cell.appendChild(b); cell.appendChild(h('small', null, m[0]));
+        g.appendChild(cell);
+      });
+      card.appendChild(g);
+      const rt = h('p', 'rp-rates');
+      if (k.part_views_mes != null) {
+        rt.appendChild(document.createTextNode('Este post representou '));
+        const a = h('span', null, F.d1(k.part_views_mes) + '%'); mark(a, 'influ_calc', 'part_views_mes', w); rt.appendChild(a);
+        rt.appendChild(document.createTextNode(' das visualizações do perfil no mês · '));
+      }
+      if (k.compart_mil != null) {
+        rt.appendChild(document.createTextNode('Compartilhamentos por mil views '));
+        const b = h('span', null, F.d1(k.compart_mil)); mark(b, 'influ_calc', 'compart_mil', w); rt.appendChild(b);
+      }
+      if (rt.childNodes.length) card.appendChild(rt);
+    } else {
+      card.appendChild(h('p', 'rp-pend', 'Métricas deste post ainda não foram registradas.'));
+    }
+    if (r.analise) {
+      const an = h('p', 'rp-al-b', r.analise); mark(an, 'influenciadores', 'analise', w); card.appendChild(an);
+    }
+    [['De onde vieram as visualizações', 'fontes'], ['Quem assistiu', 'publico']].forEach(pair => {
+      if (!r[pair[1]]) return;
+      const p = h('p', 'rp-rates'); p.appendChild(h('b', null, pair[0] + ': '));
+      const sp = h('span', null, r[pair[1]]); mark(sp, 'influenciadores', pair[1], w); p.appendChild(sp); card.appendChild(p);
+    });
+    if (r.nota) card.appendChild(h('p', 'rp-pend', r.nota));
+    el.appendChild(card);
+  });
+});
+
+/* ---------- imprensa ---------- */
+dash.draw('imp_box', el => {
+  el.replaceChildren();
+  const c = ctx();
+  if (!c || c.ano) return;
+  const r = (c.g('imprensa') || []).find(x => +x.mes_idx === c.n);
+  if (!r) return;
+  const w = 'mes_idx=' + r.mes_idx;
+  if (r.status === 'pendente') {
+    const p = h('p', 'rp-empty', r.resumo); mark(p, 'imprensa', 'resumo', w);
+    el.appendChild(p);
+    return;
+  }
+  const st = h('div', 'rp-press-stats');
+  const a = h('div'); a.appendChild(h('p', 'rp-kl', 'Inserções'));
+  const av = h('p', 'rp-kv'); const avs = h('span', null, r.insercoes === null ? '—' : F.n(r.insercoes)); mark(avs, 'imprensa', 'insercoes', w); av.appendChild(avs); a.appendChild(av);
+  a.appendChild(h('p', 'rp-ks', 'publicações'));
+  const b = h('div'); b.appendChild(h('p', 'rp-kl', 'Destaque'));
+  const bs = h('p', null, r.destaque || '—'); mark(bs, 'imprensa', 'destaque', w); b.appendChild(bs);
+  st.appendChild(a); st.appendChild(b);
+  el.appendChild(st);
+  const rs = h('p', 'rp-al-p', r.resumo); mark(rs, 'imprensa', 'resumo', w);
+  rs.style.marginTop = '14px';
+  el.appendChild(rs);
+  if (r.pautas) {
+    const pl = h('div', 'rp-list'); pl.style.marginTop = '12px';
+    pl.appendChild(h('p', 'rp-kl', 'Pautas em destaque'));
+    String(r.pautas).split(' | ').forEach(x => pl.appendChild(h('p', null, '📌 ' + x)));
+    el.appendChild(pl);
+  }
+  const cl = (c.g('clipping') || []).filter(x => +x.mes_idx === c.n);
+  if (cl.length) {
+    const box = h('div', 'rp-list'); box.style.marginTop = '12px';
+    box.appendChild(h('p', 'rp-kl', 'Clippings (' + cl.length + ')'));
+    cl.forEach(x => {
+      const li = h('div', 'rp-li');
+      li.appendChild(h('b', null, x.veiculo));
+      li.appendChild(safeLink(h('a'), x.url, x.url));
+      box.appendChild(li);
+    });
+    el.appendChild(box);
+  }
+});
+
+/* ---------- gráficos ---------- */
+function showTip(box, tip, x, y, lines) {
+  tip.replaceChildren();
+  lines.forEach(l => tip.appendChild(h('div', null, l)));
+  tip.style.display = 'block';
+  const bw = box.clientWidth, tw = tip.offsetWidth;
+  let left = x + 12;
+  if (left + tw > bw) left = Math.max(0, x - tw - 12);
+  tip.style.left = left + 'px';
+  tip.style.top = Math.max(0, y - 12) + 'px';
+}
+function drawSeries(el, rows, o) {
+  el.replaceChildren();
+  if (!rows || !rows.length) { el.textContent = '—'; return; }
+  const W = Math.max(240, Math.floor(el.clientWidth || 320)), H = 196;
+  const top = o.marks ? 38 : 24, bot = 24;
+  const S = o.series;
+  const val = (r, s) => (r[s.f] === null || r[s.f] === undefined ? 0 : +r[s.f]);
+  const tot = r => S.reduce((a, s) => a + val(r, s), 0);
+  const ymax = (o.kind === 'stack' ? d3.max(rows, tot) : d3.max(rows, r => d3.max(S, s => val(r, s)))) || 1;
+  const y = d3.scaleLinear().domain([0, ymax]).nice(4).range([H - bot, top]);
+  const ticks = y.ticks(4);
+  const labs = ticks.map(t => o.axis(t));
+  const left = Math.min(74, 14 + 6.2 * d3.max(labs, s => s.length));
+  const x = d3.scaleBand().domain(rows.map(r => r.mes_idx)).range([left, W - 6]).paddingInner(0.22).paddingOuter(0.12);
+  const bw = x.bandwidth();
+  const box = h('div', 'rp-chart'); el.appendChild(box);
+  const svg = d3.select(box).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('width', '100%').attr('height', H)
+    .attr('role', 'img').attr('aria-label', o.aria);
+  svg.append('g').selectAll('line').data(ticks).join('line')
+    .attr('x1', left).attr('x2', W - 6).attr('y1', t => y(t)).attr('y2', t => y(t)).style('stroke', GRID);
+  svg.append('g').selectAll('text').data(ticks).join('text')
+    .attr('x', left - 6).attr('y', t => y(t) + 3.5).attr('text-anchor', 'end').attr('class', 'rp-ax').text((t, i) => labs[i]);
+  svg.append('g').selectAll('text').data(rows).join('text')
+    .attr('x', r => x(r.mes_idx) + bw / 2).attr('y', H - 8).attr('text-anchor', 'middle').attr('class', 'rp-ax').text(r => String(r.mes).slice(0, 3));
+  const wide = x.step() >= 40 && W >= 380;
+  const headOf = r => (o.kind === 'stack' ? tot(r) : val(r, S[0]));
+  if (o.kind === 'line') {
+    const s = S[0];
+    const pts = rows.map(r => [x(r.mes_idx) + bw / 2, y(val(r, s))]);
+    svg.append('path').attr('d', d3.line()(pts)).attr('fill', 'none').attr('stroke-width', 2).style('stroke', BR[s.c || 0]);
+    svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', d => d[0]).attr('cy', d => d[1]).attr('r', 3.5).style('fill', BR[s.c || 0]);
+  } else {
+    rows.forEach(r => {
+      let acc = 0;
+      S.forEach(s => {
+        const v = val(r, s), y0 = o.kind === 'stack' ? acc : 0;
+        acc += v;
+        svg.append('rect').attr('x', x(r.mes_idx)).attr('width', bw).attr('y', y(y0 + v))
+          .attr('height', Math.max(0, y(y0) - y(y0 + v))).attr('rx', 2).style('fill', BR[s.c || 0]);
+      });
+    });
+  }
+  if (wide) {
+    svg.append('g').selectAll('text').data(rows).join('text')
+      .attr('x', r => x(r.mes_idx) + bw / 2).attr('y', r => y(headOf(r)) - 6).attr('text-anchor', 'middle').attr('class', 'rp-vl').text(r => o.lab(headOf(r)));
+  }
+  if (o.marks) {
+    rows.forEach(r => {
+      const k = o.marks(r), cx0 = x(r.mes_idx) + bw / 2;
+      for (let i = 0; i < k; i++) {
+        svg.append('circle').attr('cx', cx0 + (i - (k - 1) / 2) * 7.5).attr('cy', 9).attr('r', 3).style('fill', 'var(--rp-gold)');
+      }
+    });
+  }
+  const tip = h('div', 'rp-tip'); box.appendChild(tip);
+  const go = (ev, r) => { const b = box.getBoundingClientRect(); showTip(box, tip, ev.clientX - b.left, ev.clientY - b.top, o.tip(r)); };
+  svg.append('g').selectAll('rect').data(rows).join('rect')
+    .attr('x', r => x(r.mes_idx) - (x.step() - bw) / 2).attr('width', x.step()).attr('y', 0).attr('height', H).attr('fill', 'transparent')
+    .on('pointermove', go).on('click', go).on('pointerleave', () => { tip.style.display = 'none'; });
+  const lg = h('div', 'rp-legend');
+  (o.legend || []).forEach(l => {
+    const sp = h('span'); const sw = h('i'); sw.style.background = BR[l.c]; sp.appendChild(sw); sp.appendChild(document.createTextNode(l.label)); lg.appendChild(sp);
+  });
+  if (o.marks) { const sp = h('span'); sp.appendChild(h('i', 'dot')); sp.appendChild(document.createTextNode('Publicação de influenciador registrada')); lg.appendChild(sp); }
+  if (lg.childNodes.length) el.appendChild(lg);
+}
+function joined(c) {
+  return c.meses.slice().sort((a, b) => a.mes_idx - b.mes_idx).map(r => Object.assign({}, r, c.mensal.find(x => +x.mes_idx === +r.mes_idx) || {}));
+}
+function chartDraw(name, o) {
+  dash.draw(name, el => {
+    const c = ctx();
+    if (!c || !c.ano) { el.textContent = '—'; return; }
+    const opt = typeof o === 'function' ? o(c) : o;
+    drawSeries(el, joined(c), opt);
+  });
+}
+chartDraw('ch_inv', { kind: 'bar', series: [{ f: 'investido', c: 0 }], axis: F.brlk, lab: F.k,
+  aria: 'Barras com o investimento em anúncios de cada mês, em reais',
+  tip: r => [r.mes, 'Investido: ' + F.brl(r.investido)] });
+chartDraw('ch_res', { kind: 'bar', series: [{ f: 'resultados', c: 0 }], axis: F.k, lab: F.k,
+  aria: 'Barras com as visitas ao perfil geradas pelos anúncios em cada mês',
+  tip: r => [r.mes, 'Visitas: ' + F.n(r.resultados)] });
+chartDraw('ch_cpr', { kind: 'line', series: [{ f: 'cpr', c: 0 }], axis: F.brl2, lab: F.brl2,
+  aria: 'Linha com o custo por visita ao perfil de cada mês, em reais',
+  tip: r => [r.mes, 'Custo por visita: ' + F.brl(r.cpr)] });
+chartDraw('ch_cpm', { kind: 'line', series: [{ f: 'cpm', c: 0 }], axis: F.brl2, lab: F.brl2,
+  aria: 'Linha com o custo por mil impressões de cada mês, em reais',
+  tip: r => [r.mes, 'CPM: ' + F.brl(r.cpm)] });
+chartDraw('ch_novos', { kind: 'bar', series: [{ f: 'novos_seguidores', c: 0 }], axis: F.k, lab: F.k,
+  aria: 'Barras com os novos seguidores de cada mês',
+  tip: r => [r.mes, 'Novos seguidores: ' + F.n(r.novos_seguidores)] });
+chartDraw('ch_views', c => {
+  const infl = c.g('influenciadores') || [];
+  return { kind: 'stack', series: [{ f: 'views_organicas', c: 0 }, { f: 'views_pagas', c: 1 }], axis: F.k, lab: F.k,
+    aria: 'Barras empilhadas com as visualizações orgânicas e pagas de cada mês, com marcadores nos meses com publicações de influenciadores',
+    legend: [{ label: 'Orgânicas', c: 0 }, { label: 'Pagas', c: 1 }],
+    marks: r => infl.filter(x => +x.mes_idx === +r.mes_idx).length,
+    tip: r => [r.mes, 'Orgânicas: ' + F.n(r.views_organicas), 'Pagas: ' + F.n(r.views_pagas), 'Total: ' + F.n(r.views),
+      'Influenciadores: ' + infl.filter(x => +x.mes_idx === +r.mes_idx).length] };
+});
+
+/* ---------- público ---------- */
+function drawAge(el, rows) {
+  el.replaceChildren();
+  if (!rows.length) return;
+  const W = Math.max(260, Math.floor(el.clientWidth || 320)), H = 220, top = 22, bot = 24, left = 34;
+  const x0 = d3.scaleBand().domain(rows.map(r => r.nome)).range([left, W - 6]).paddingInner(0.2);
+  const x1 = d3.scaleBand().domain(['mulheres', 'homens']).range([0, x0.bandwidth()]).padding(0.08);
+  const ymax = d3.max(rows, r => Math.max(+r.mulheres, +r.homens)) || 1;
+  const y = d3.scaleLinear().domain([0, ymax]).nice(4).range([H - bot, top]);
+  const ticks = y.ticks(4);
+  const box = h('div', 'rp-chart'); el.appendChild(box);
+  const svg = d3.select(box).append('svg').attr('viewBox', '0 0 ' + W + ' ' + H).attr('width', '100%').attr('height', H)
+    .attr('role', 'img').attr('aria-label', 'Barras com a porcentagem de seguidoras e seguidores em cada faixa de idade');
+  svg.append('g').selectAll('line').data(ticks).join('line').attr('x1', left).attr('x2', W - 6).attr('y1', t => y(t)).attr('y2', t => y(t)).style('stroke', GRID);
+  svg.append('g').selectAll('text').data(ticks).join('text').attr('x', left - 6).attr('y', t => y(t) + 3.5).attr('text-anchor', 'end').attr('class', 'rp-ax').text(t => t + '%');
+  svg.append('g').selectAll('text').data(rows).join('text').attr('x', r => x0(r.nome) + x0.bandwidth() / 2).attr('y', H - 8).attr('text-anchor', 'middle').attr('class', 'rp-ax').text(r => r.nome);
+  rows.forEach(r => {
+    ['mulheres', 'homens'].forEach((k, j) => {
+      const v = +r[k];
+      svg.append('rect').attr('x', x0(r.nome) + x1(k)).attr('width', x1.bandwidth()).attr('y', y(v)).attr('height', Math.max(0, y(0) - y(v))).attr('rx', 2).style('fill', BR[j]);
+      if (x0.bandwidth() >= 44) svg.append('text').attr('x', x0(r.nome) + x1(k) + x1.bandwidth() / 2).attr('y', y(v) - 4).attr('text-anchor', 'middle').attr('class', 'rp-vl').text(F.d1(v));
+    });
+  });
+  const tip = h('div', 'rp-tip'); box.appendChild(tip);
+  const go = (ev, r) => { const b = box.getBoundingClientRect(); showTip(box, tip, ev.clientX - b.left, ev.clientY - b.top, [r.nome + ' anos', 'Mulheres: ' + F.pct(+r.mulheres), 'Homens: ' + F.pct(+r.homens)]); };
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', r => x0(r.nome) - (x0.step() - x0.bandwidth()) / 2).attr('width', x0.step()).attr('y', 0).attr('height', H).attr('fill', 'transparent')
+    .on('pointermove', go).on('click', go).on('pointerleave', () => { tip.style.display = 'none'; });
+  const lg = h('div', 'rp-legend');
+  [['Mulheres', 0], ['Homens', 1]].forEach(l => { const sp = h('span'); const sw = h('i'); sw.style.background = BR[l[1]]; sp.appendChild(sw); sp.appendChild(document.createTextNode(l[0])); lg.appendChild(sp); });
+  el.appendChild(lg);
+}
+function barRows(parent, rows, grp, w0) {
+  rows.forEach((r, i) => {
+    const row = h('div', 'rp-row');
+    const hd = h('div', 'rp-row-h');
+    hd.appendChild(h('span', null, (i === 0 ? '🥇 ' : '') + r.nome));
+    const v = h('span', null, F.pct(+r.pct)); mark(v, 'publico', 'pct', w0 + '&grupo=' + grp + '&nome=' + enc(r.nome));
+    hd.appendChild(v);
+    row.appendChild(hd);
+    const bar = h('div', 'rp-bar'); const fill = h('i'); fill.style.width = Math.max(1, (+r.pct / (+rows[0].pct || 1)) * 100) + '%'; bar.appendChild(fill);
+    row.appendChild(bar);
+    parent.appendChild(row);
+  });
+}
+dash.draw('pub_box', el => {
+  el.replaceChildren();
+  const c = ctx();
+  if (!c || c.ano) return;
+  const all = (c.g('publico') || []).filter(r => +r.mes_idx === c.n);
+  if (!all.length) return;
+  const w0 = 'mes_idx=' + c.n;
+  const by = g => all.filter(r => r.grupo === g);
+  const g1 = h('div', 'rp-grid2');
+  const a = h('div', 'rp-card'); a.style.display = 'grid'; a.style.gap = '14px'; a.style.alignContent = 'start';
+  const tot = h('div'); tot.appendChild(h('p', 'rp-kl', 'Seguidores totais'));
+  const tv = h('p', 'rp-kv'); const ts = h('span', null, c.m ? F.n(c.m.seguidores_total) : '—'); mark(ts, 'meses', 'seguidores_total', w0); tv.appendChild(ts); tot.appendChild(tv);
+  a.appendChild(tot);
+  const gen = by('genero');
+  if (gen.length) {
+    const gb = h('div', 'rp-row'); gb.appendChild(h('p', 'rp-kl', 'Gênero'));
+    const mul = gen.find(r => r.nome === 'Mulheres'), hom = gen.find(r => r.nome === 'Homens');
+    const bar = h('div', 'rp-bar'); const fill = h('i'); fill.style.width = (mul ? +mul.pct : 0) + '%'; bar.appendChild(fill); gb.appendChild(bar);
+    const hd = h('div', 'rp-row-h');
+    const l = h('span'); l.appendChild(document.createTextNode('Mulheres '));
+    const lv = h('span', null, mul ? F.pct(+mul.pct) : '—'); mark(lv, 'publico', 'pct', w0 + '&grupo=genero&nome=Mulheres'); l.appendChild(lv);
+    const rr = h('span'); rr.appendChild(document.createTextNode('Homens '));
+    const rv = h('span', null, hom ? F.pct(+hom.pct) : '—'); mark(rv, 'publico', 'pct', w0 + '&grupo=genero&nome=Homens'); rr.appendChild(rv);
+    hd.appendChild(l); hd.appendChild(rr); gb.appendChild(hd);
+    a.appendChild(gb);
+  }
+  const pa = by('pais');
+  if (pa.length) { const pb = h('div', 'rp-row'); pb.appendChild(h('p', 'rp-kl', 'Principais países')); barRows(pb, pa, 'pais', w0); a.appendChild(pb); }
+  g1.appendChild(a);
+  const b = h('div', 'rp-card');
+  b.appendChild(h('p', 'rp-ch-t', 'Faixa etária e gênero (% dos seguidores)'));
+  const chart = h('div'); b.appendChild(chart);
+  drawAge(chart, by('faixa'));
+  g1.appendChild(b);
+  el.appendChild(g1);
+  const ci = by('cidade');
+  if (ci.length) {
+    const cc = h('div', 'rp-card'); cc.style.display = 'grid'; cc.style.gap = '10px';
+    cc.appendChild(h('p', 'rp-ch-t', 'Principais cidades'));
+    barRows(cc, ci, 'cidade', w0);
+    el.appendChild(cc);
+  }
+});
+
+/* ---------- aba Ano ---------- */
+function anoDraw(name, field, fmt) {
+  dash.draw(name, el => {
+    const c = ctx();
+    if (!c || !c.ano) { el.textContent = '—'; return; }
+    const a = c.g('ano');
+    const row = a && a[0];
+    mark(el, 'ano', field, null);
+    el.setAttribute('data-row', '0');
+    const v = row ? row[field] : null;
+    el.textContent = v === null || v === undefined ? '—' : fmt(v);
+  });
+}
+anoDraw('ak_inv', 'investido_total', F.brl0);
+anoDraw('ak_res', 'resultados_total', F.n);
+anoDraw('ak_cpr', 'cpr_medio', F.brl);
+anoDraw('ak_nov', 'novos_total', F.n);
+anoDraw('ak_seg', 'seguidores_atual', F.n);
+dash.draw('ano_resumo', el => {
+  const c = ctx();
+  if (!c || !c.ano) { el.textContent = '—'; return; }
+  const a = c.g('ano');
+  el.setAttribute('data-row', '0');
+  el.textContent = a && a[0] ? a[0].resumo : '—';
+});
+dash.draw('ano_alertas', el => {
+  el.replaceChildren();
+  const c = ctx();
+  if (!c || !c.ano) return;
+  const al = c.g('alertas');
+  if (!al) { el.textContent = '—'; return; }
+  c.meses.slice().sort((a, b) => a.mes_idx - b.mes_idx).forEach(m => {
+    const rows = al.filter(r => +r.mes_idx === +m.mes_idx).sort((a, b) => a.ordem - b.ordem);
+    if (!rows.length) return;
+    const sec = h('section', 'rp-mth');
+    sec.appendChild(h('h3', null, m.mes));
+    const list = h('div', 'rp-alist');
+    rows.forEach(r => list.appendChild(alertItem(r, true)));
+    sec.appendChild(list);
+    el.appendChild(sec);
+  });
+  if (!el.childNodes.length) el.appendChild(h('p', 'rp-empty', 'Nenhuma variação fora do padrão no ano até aqui.'));
+});
+dash.draw('ano_tbody', tb => {
+  tb.replaceChildren();
+  const c = ctx();
+  if (!c || !c.ano) return;
+  joined(c).forEach(r => {
+    const tr = document.createElement('tr');
+    tr.setAttribute('data-key', enc(r.mes_idx));
+    tr.appendChild(h('td', null, r.mes));
+    [[r.investido, F.brl], [r.resultados, F.n], [r.cpr, F.brl], [r.impressoes, F.n], [r.cpm, F.brl], [r.views, F.n], [r.novos_seguidores, F.n]].forEach(p =>
+      tr.appendChild(h('td', 'rp-num', p[0] === null || p[0] === undefined ? '—' : p[1](p[0]))));
+    tb.appendChild(tr);
+  });
+});
+dash.draw('ano_influ_tbody', tb => {
+  tb.replaceChildren();
+  const c = ctx();
+  if (!c || !c.ano) return;
+  const names = {};
+  c.meses.forEach(m => { names[m.mes_idx] = m.mes; });
+  (c.g('influenciadores') || []).slice().sort((a, b) => a.mes_idx - b.mes_idx).forEach(r => {
+    const tr = document.createElement('tr');
+    tr.setAttribute('data-key', enc(r.mes_idx) + ',' + enc(r.perfil));
+    tr.appendChild(h('td', null, names[r.mes_idx] || String(r.mes_idx)));
+    const tdp = h('td'); tdp.appendChild(safeLink(h('a', 'rp-link'), r.url, r.perfil)); tr.appendChild(tdp);
+    tr.appendChild(h('td', 'rp-num', r.views === null || r.views === undefined ? '—' : F.n(r.views)));
+    tb.appendChild(tr);
+  });
+});
+</script>
+
+</div>
+<script>window.__go()</script>
+
+</body></html>
